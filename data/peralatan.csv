@@ -1,0 +1,15 @@
+kode,nama,kategori,harga_barang,harga_sewa,stok
+P001,Tenda,Tidur,800000,40000,20
+P002,Carrier,Pendakian,600000,25000,40
+P003,Tracking pool,Pendakian,150000,10000,40
+P004,Sepatu,Pendakian,500000,20000,60
+P005,Headlamp,Pendakian,120000,8000,40
+P006,Sleeping bag,Tidur,250000,15000,60
+P007,Jacket,Pendakian,400000,20000,15
+P008,Matras,Tidur,80000,5000,40
+P009,Kompor kotak,Masak,150000,10000,20
+P010,Cooking set,Masak,180000,12000,20
+P011,Senter mini,Pendakian,60000,5000,40
+P012,Hammock,Tidur,150000,10000,15
+P013,Kursi lipat,Umum,120000,8000,30
+P014,Meja lipat,Umum,250000,12000,15
