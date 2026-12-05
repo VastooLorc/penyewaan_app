@@ -1,0 +1,19 @@
+{
+  "toko": "TrekRent",
+  "kota": "Surabaya",
+  "catatan": null,
+  "pelanggan": [
+    {"nama": "Budi", "no_hp": "081234567890", "jaminan": "KTP", "aktif": true},
+    {"nama": "Sari Wulandari", "no_hp": "081298765432", "jaminan": "KTM", "aktif": true},
+    {"nama": "Andi Pratama", "no_hp": "082134567811", "jaminan": "SIM", "aktif": true},
+    {"nama": "Dewi Lestari", "no_hp": "085712349876", "jaminan": "KTP", "aktif": true},
+    {"nama": "Rizky Hidayat", "no_hp": "081355577788", "jaminan": "KTM", "aktif": true},
+    {"nama": "Nadia Putri", "no_hp": "087855512345", "jaminan": "KTP", "aktif": true},
+    {"nama": "Fajar Nugroho", "no_hp": "081911223344", "jaminan": "SIM", "aktif": true},
+    {"nama": "Maya Anggraini", "no_hp": "082244556677", "jaminan": "KTP", "aktif": true},
+    {"nama": "Bima Saputra", "no_hp": "085233344455", "jaminan": "KTM", "aktif": true},
+    {"nama": "Citra Ayu", "no_hp": "081377788899", "jaminan": "KTP", "aktif": true},
+    {"nama": "Hendra Wijaya", "no_hp": "089600011122", "jaminan": "SIM", "aktif": false},
+    {"nama": "Lina Marlina", "no_hp": "081544433322", "jaminan": "KTP", "aktif": false}
+  ]
+}
