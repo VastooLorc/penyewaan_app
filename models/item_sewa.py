@@ -26,3 +26,6 @@ class ItemSewa:
 
     def __str__(self):
         return f"{self.peralatan} x{self.jumlah} ({self.durasi_hari} hari)"
+
+
+
