@@ -166,7 +166,6 @@ class AplikasiTrekRent(tk.Tk):
         self.tab.pack(fill="both", expand=True, padx=10, pady=8)
         self._tab_stok()
         self._tab_sewa()
-        self._tab_sewa()
         self.tab_sewa = self.tab.tabs()[-1]
         self._tab_rekomendasi()
         self._tab_kembali()
