@@ -1,6 +1,7 @@
 
 from data.stok_persewaan import PERSEN_DENDA, isi_gudang
-from models import Gudang
+from models import Gudang 
+import unittest
 
 
 class TestDataStok(unittest.TestCase):
